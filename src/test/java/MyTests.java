@@ -24,10 +24,7 @@ public class MyTests {
     @Test
     public void emptyInfoTest(){
         Person testPerson  = new Person("john", 12, "cairo", "");
-        Assertions.assertAll(
-                ()-> Assertions.assertTrue(testPerson.getOccupation().isEmpty()),
-                ()-> Assertions.assertNull(testPerson.getOccupation())
-        );
+        Assertions.assertTrue(testPerson.getOccupation().isEmpty());
     }
 
 
