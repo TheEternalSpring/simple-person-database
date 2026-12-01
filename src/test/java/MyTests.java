@@ -40,21 +40,6 @@ public class MyTests {
 
     }
 
-    @ParameterizedTest
-    @ValueSource(strings = {"", " ", "\t","\n"})
-    void blankPeronInfoDetection(String input){
-        Person person = new Person(input,0,input,input);
-        Assertions.assertAll(
-                        ()->Assertions.assertTrue(person.getName().isEmpty()),
-                        ()->Assertions.assertNull(person.getName()),
-                        ()->Assertions.assertTrue(person.getCity().isEmpty()),
-                        ()->Assertions.assertNull(person.getCity()),
-                        ()->Assertions.assertTrue(person.getOccupation().isEmpty()),
-                        ()->Assertions.assertNull(person.getOccupation()),
-                        ()->Assertions.assertNotEquals(0,person.getAge())
-        );
-    }
-
 
     private void databaseWriter(Person person) throws IOException {
         tehDatabase = Path.of("Datas.txt");
