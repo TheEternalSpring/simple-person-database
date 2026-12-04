@@ -1,8 +1,5 @@
 import org.junit.jupiter.api.Assertions;
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.junit.jupiter.params.ParameterizedTest;
-import org.junit.jupiter.params.provider.ValueSource;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.file.Path;
@@ -13,11 +10,6 @@ public class MyTests {
     private Path tehDatabase;
     private FileWriter databaseWriter;
     public int count = 0;
-
-    @BeforeEach
-    void setUp() throws Exception {
-
-    }
 
 
 
